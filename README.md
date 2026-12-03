@@ -156,7 +156,7 @@ It helps understand student performance, monthly attendance trends, subject-wise
 
 ### 3. Dashboard Screenshot
 
-![Student Academic Performance Dashboard](Assets/Academic.webp)
+![Student Academic Performance Dashboard](Dashboard%20Image/Academic.png)
 
 **Academic Performance Dashboard**
 
@@ -211,7 +211,7 @@ The dashboard displays the following student behavior categories:
 
 ### 4. Dashboard Screenshot
 
-![Student Behavioral Performance Dashboard](Assets/Behavioral.webp)
+![Student Behavioral Performance Dashboard](Dashboard%20Image/Behavioral.png)
 
 **Behavioral Performance Dashboard**
 
@@ -406,7 +406,7 @@ The demonstration covers:
 - KPI monitoring
 - Key business insights
 
-**[▶️ View Full Dashboard Walkthrough](YOUR_VIDEO_LINK_HERE)**
+**[▶️ View Full Dashboard Walkthrough](https://drive.google.com/file/d/1rcLFowyr8uPYnkxjucCFeM13CXoZUiNL/view?usp=drive_link)**
 
 ---
 
